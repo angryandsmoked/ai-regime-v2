@@ -61,7 +61,20 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
+				},
+				regime: {
+					primary: 'hsl(var(--regime-primary))',
+					secondary: 'hsl(var(--regime-secondary))',
+					dark: 'hsl(var(--regime-dark))'
 				}
+			},
+			fontFamily: {
+				sans: ['Inter', 'system-ui', 'sans-serif'],
+			},
+			letterSpacing: {
+				'wide': '0.025em',
+				'wider': '0.05em',
+				'widest': '0.1em',
 			},
 			borderRadius: {
 				lg: 'var(--radius)',

@@ -1,49 +1,74 @@
 interface LogoProps {
   className?: string;
+  variant?: "full" | "icon";
 }
 
-export const Logo = ({ className = "h-8 w-auto" }: LogoProps) => {
+export const Logo = ({ className = "", variant = "full" }: LogoProps) => {
   return (
-    <div className={`flex items-center space-x-3 ${className}`}>
-      {/* AI Regime semi-circular logo */}
-      <div className="relative w-8 h-8">
+    <div className={`flex items-center ${variant === "full" ? "space-x-3" : ""} ${className}`}>
+      {/* Enhanced AI Regime logo */}
+      <div className="relative w-8 h-8 md:w-10 md:h-10">
         <svg
-          viewBox="0 0 32 32"
+          viewBox="0 0 40 40"
           className="w-full h-full"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          {/* Outer arc */}
+          {/* Outer geometric frame */}
           <path
-            d="M4 16C4 8.268 10.268 2 18 2C25.732 2 32 8.268 32 16"
+            d="M6 20C6 11.163 13.163 4 22 4C30.837 4 38 11.163 38 20"
             stroke="currentColor"
-            strokeWidth="3"
+            strokeWidth="2.5"
             strokeLinecap="round"
-            className="text-primary"
+            className="text-regime-primary"
           />
-          {/* Inner arc */}
+          {/* Inner arc with gradient effect */}
           <path
-            d="M8 16C8 10.477 12.477 6 18 6C23.523 6 28 10.477 28 16"
+            d="M10 20C10 13.373 15.373 8 22 8C28.627 8 34 13.373 34 20"
             stroke="currentColor"
-            strokeWidth="2"
+            strokeWidth="1.5"
             strokeLinecap="round"
-            className="text-muted-foreground"
+            className="text-regime-secondary opacity-80"
           />
-          {/* Center divider */}
+          {/* Center neural network node */}
+          <circle
+            cx="22"
+            cy="20"
+            r="2"
+            fill="currentColor"
+            className="text-regime-primary"
+          />
+          {/* Neural connections */}
           <line
-            x1="18"
-            y1="2"
-            x2="18"
-            y2="16"
+            x1="22"
+            y1="4"
+            x2="22"
+            y2="18"
             stroke="currentColor"
             strokeWidth="1"
-            className="text-muted-foreground"
+            className="text-regime-secondary opacity-60"
           />
+          <line
+            x1="22"
+            y1="22"
+            x2="22"
+            y2="36"
+            stroke="currentColor"
+            strokeWidth="1"
+            className="text-regime-secondary opacity-60"
+          />
+          {/* Side nodes */}
+          <circle cx="14" cy="12" r="1" fill="currentColor" className="text-regime-secondary opacity-40" />
+          <circle cx="30" cy="12" r="1" fill="currentColor" className="text-regime-secondary opacity-40" />
+          <line x1="22" y1="20" x2="14" y2="12" stroke="currentColor" strokeWidth="0.5" className="text-regime-secondary opacity-30" />
+          <line x1="22" y1="20" x2="30" y2="12" stroke="currentColor" strokeWidth="0.5" className="text-regime-secondary opacity-30" />
         </svg>
       </div>
-      <span className="text-xl font-medium tracking-wider uppercase">
-        AI REGIME
-      </span>
+      {variant === "full" && (
+        <span className="text-lg md:text-xl font-medium tracking-wider uppercase text-foreground">
+          AI REGIME
+        </span>
+      )}
     </div>
   );
 };

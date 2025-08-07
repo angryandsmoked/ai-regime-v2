@@ -65,7 +65,8 @@ export default {
 				regime: {
 					primary: 'hsl(var(--regime-primary))',
 					secondary: 'hsl(var(--regime-secondary))',
-					dark: 'hsl(var(--regime-dark))'
+					dark: 'hsl(var(--regime-dark))',
+					accent: 'hsl(var(--regime-accent))'
 				}
 			},
 			fontFamily: {

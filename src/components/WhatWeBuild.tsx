@@ -32,31 +32,31 @@ export const WhatWeBuild = () => {
   ];
 
   return (
-    <section id="what-we-build" className="py-24 bg-gradient-subtle">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <h2 className="regime-text-medium text-center text-primary mb-20">
+    <section id="what-we-build" className="py-16 sm:py-24 bg-gradient-subtle">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-center text-foreground mb-12 sm:mb-20 tracking-tight lowercase">
           what we build
         </h2>
         
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
           {offerings.map((offering, index) => (
-            <div key={index} className="regime-card group">
-              <div className="text-muted-foreground mb-6 group-hover:text-primary transition-colors">
+            <div key={index} className="bg-card border border-border rounded-lg p-6 sm:p-8 hover:bg-card/80 transition-all duration-300 hover:scale-105 group">
+              <div className="text-muted-foreground mb-4 sm:mb-6 group-hover:text-regime-primary transition-colors">
                 {offering.icon}
               </div>
               
-              <h3 className="text-xl font-medium lowercase mb-4 text-primary">
+              <h3 className="text-lg sm:text-xl font-medium lowercase mb-3 sm:mb-4 text-foreground">
                 {offering.title}
               </h3>
               
-              <p className="text-muted-foreground mb-8 leading-relaxed">
+              <p className="text-muted-foreground mb-6 sm:mb-8 leading-relaxed text-sm sm:text-base">
                 {offering.description}
               </p>
               
               <Button 
                 variant="outline" 
                 size="sm"
-                className="lowercase font-medium tracking-wide"
+                className="lowercase font-medium tracking-wide border-regime-secondary text-regime-secondary hover:bg-regime-secondary hover:text-regime-dark transition-colors duration-200"
               >
                 explore
               </Button>

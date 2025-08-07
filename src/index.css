@@ -32,9 +32,10 @@
     --ring: 0 0% 60%;
     
     /* AI Regime brand colors */
-    --regime-primary: 0 0% 98%;
-    --regime-secondary: 220 13% 15%;
+    --regime-primary: 64 79% 65%;
+    --regime-secondary: 200 25% 75%;
     --regime-dark: 220 13% 6%;
+    --regime-accent: 280 50% 60%;
     
     /* Cinematic gradients */
     --gradient-primary: linear-gradient(135deg, hsl(220 13% 6%) 0%, hsl(220 13% 12%) 50%, hsl(220 13% 8%) 100%);
